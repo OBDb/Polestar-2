@@ -1,0 +1,11 @@
+command_id: D016.1EC60E80.22EE36|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_COMP_INLET_SENS_T: 1.16
+  response: 1EC60E800562EE360AB7
+- expected_values:
+    POLESTAR2_COMP_INLET_SENS_T: 8.36
+  response: 1EC60E800562EE360AFF
+- expected_values:
+    POLESTAR2_COMP_INLET_SENS_T: 9.16
+  response: 1EC60E800562EE360B07

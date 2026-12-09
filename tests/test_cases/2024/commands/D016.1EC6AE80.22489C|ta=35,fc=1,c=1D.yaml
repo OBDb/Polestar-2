@@ -1,0 +1,5 @@
+command_id: D016.1EC6AE80.22489C|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_CHG_POWER_LIM: 129.99987
+  response: 1EC6AE800762489C07BFA480
