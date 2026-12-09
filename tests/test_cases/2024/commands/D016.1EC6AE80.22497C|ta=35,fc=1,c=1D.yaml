@@ -1,0 +1,14 @@
+command_id: D016.1EC6AE80.22497C|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HVBAT_CELL_VOLTAGES: 418.3
+  response: 1EC6AE800562497CA366
+- expected_values:
+    POLESTAR2_HVBAT_CELL_VOLTAGES: 419.7
+  response: 1EC6AE800562497CA3F2
+- expected_values:
+    POLESTAR2_HVBAT_CELL_VOLTAGES: 422.5
+  response: 1EC6AE800562497CA50A
+- expected_values:
+    POLESTAR2_HVBAT_CELL_VOLTAGES: 426.1
+  response: 1EC6AE800562497CA672
