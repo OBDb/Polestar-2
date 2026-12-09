@@ -1,0 +1,32 @@
+command_id: D016.1EC6AE80.224804|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 24.2
+  response: 1EC6AE800562480400F2
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 24.5
+  response: 1EC6AE800562480400F5
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 24.6
+  response: 1EC6AE800562480400F6
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 24.7
+  response: 1EC6AE800562480400F7
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 25.1
+  response: 1EC6AE800562480400FB
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 25.3
+  response: 1EC6AE800562480400FD
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 25.6
+  response: 1EC6AE80056248040100
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 25.7
+  response: 1EC6AE80056248040101
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 25.8
+  response: 1EC6AE80056248040102
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 25.9
+  response: 1EC6AE80056248040103

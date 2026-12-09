@@ -1,0 +1,26 @@
+command_id: D016.1EC60E80.22EE46|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 21.46
+  response: 1EC60E800562EE460B82
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 21.56
+  response: 1EC60E800562EE460B83
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 21.76
+  response: 1EC60E800562EE460B85
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 21.96
+  response: 1EC60E800562EE460B87
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 22.36
+  response: 1EC60E800562EE460B8B
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 22.66
+  response: 1EC60E800562EE460B8E
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 22.86
+  response: 1EC60E800562EE460B90
+- expected_values:
+    POLESTAR2_EXTERNAL_T_SENS: 22.96
+  response: 1EC60E800562EE460B91

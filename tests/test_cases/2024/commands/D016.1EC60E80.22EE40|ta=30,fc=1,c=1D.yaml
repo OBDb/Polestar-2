@@ -1,0 +1,8 @@
+command_id: D016.1EC60E80.22EE40|ta=30,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_WATER_COOLED_T: 18.76
+  response: 1EC60E800562EE400B67
+- expected_values:
+    POLESTAR2_WATER_COOLED_T: 22.96
+  response: 1EC60E800562EE400B91

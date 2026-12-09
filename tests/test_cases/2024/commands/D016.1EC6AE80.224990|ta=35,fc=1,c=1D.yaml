@@ -1,0 +1,29 @@
+command_id: D016.1EC6AE80.224990|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 23.4
+  response: 1EC6AE800562499000EA
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 23.5
+  response: 1EC6AE800562499000EB
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 23.7
+  response: 1EC6AE800562499000ED
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 23.9
+  response: 1EC6AE800562499000EF
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 24
+  response: 1EC6AE800562499000F0
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 24.2
+  response: 1EC6AE800562499000F2
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 24.3
+  response: 1EC6AE800562499000F3
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 24.5
+  response: 1EC6AE800562499000F5
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 24.6
+  response: 1EC6AE800562499000F6
