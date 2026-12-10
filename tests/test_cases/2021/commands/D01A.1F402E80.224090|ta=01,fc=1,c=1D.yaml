@@ -1,6 +1,18 @@
 command_id: D01A.1F402E80.224090|ta=01,fc=1,c=1D
 test_cases:
 - expected_values:
+    POLESTAR2_BAT_CURRENT: -0.125
+  response: 1F402E80056240901FFE
+- expected_values:
+    POLESTAR2_BAT_CURRENT: 0.6875
+  response: 1F402E8005624090200B
+- expected_values:
+    POLESTAR2_BAT_CURRENT: 0.75
+  response: 1F402E8005624090200C
+- expected_values:
+    POLESTAR2_BAT_CURRENT: 0.875
+  response: 1F402E8005624090200E
+- expected_values:
     POLESTAR2_BAT_CURRENT: 5.25
   response: 1F402E80056240902054
 - expected_values:

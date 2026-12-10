@@ -1,5 +1,8 @@
 command_id: D01A.1F402E80.224025|ta=01,fc=1,c=1D
 test_cases:
 - expected_values:
+    POLESTAR2_AVG_STATIC_LOW_RANGE: -72
+  response: 1F402E800562402501B7
+- expected_values:
     POLESTAR2_AVG_STATIC_LOW_RANGE: -71
   response: 1F402E800562402501B8

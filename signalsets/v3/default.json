@@ -20,27 +20,27 @@
   "signals": [
     {"id": "POLESTAR2_RR_WHL_SPD", "path": "Tires", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
-{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0303"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2025 },
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0303"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2025 },
   "signals": [
     {"id": "POLESTAR2_COMP_INLET_SENS_P",      "path": "Engine", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Compressor inlet sensor pressure"},
     {"id": "POLESTAR2_COMP_INLET_SENS_T_D016", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615,   "min": -40, "div": 100,  "add": -40, "unit": "celsius" }, "name": "Compressor inlet sensor temperature"}
   ]},
-{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0329"}, "freq": 5, "dbgfilter": { "to": 2021, "from": 2025 },
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0329"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2025 },
   "signals": [
     {"id": "POLESTAR2_COMP_OUTLET_SENS_P",      "path": "Engine", "fmt": {           "len": 16, "max": 65.53,             "div": 1000,             "unit": "bars"    }, "name": "Compressor outlet sensor pressure"},
     {"id": "POLESTAR2_COMP_OUTLET_SENS_T_D016", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615,   "min": -40, "div": 100,  "add": -40, "unit": "celsius" }, "name": "Compressor outlet sensor temperature"}
   ]},
-{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "032B"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2025 },
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "032B"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2025 },
   "signals": [
     {"id": "POLESTAR2_HIGH_V_CLT_HEATER_T",        "path": "Engine", "fmt": {           "len": 16, "max": 615, "min": -40, "div": 100, "add": -40, "unit": "celsius" }, "name": "High voltage coolant heater A, inlet temperature"},
     {"id": "POLESTAR2_HIGH_V_CLT_HEATER_OUTLET_T", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 615, "min": -40, "div": 100, "add": -40, "unit": "celsius" }, "name": "High voltage coolant heater A, outlet temperature"}
   ]},
-{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "032F"}, "freq": 0.25, "dbgfilter": { "to": 2021, "from": 2025 },
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "032F"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2025 },
   "signals": [
     {"id": "POLESTAR2_AC_COMP_MODULE_SPD",  "path": "Movement", "fmt": {"bix": 16, "len": 8, "max": 12750, "mul": 50, "unit": "rpm"    }, "name": "Air conditioning compressor module a speed"},
     {"id": "POLESTAR2_AC_COMP_MODULE_STAT", "path": "Engine",   "fmt": {"bix": 24, "len": 8, "max": 255,              "unit": "scalar" }, "name": "Air conditioning compressor module a status"}
   ]},
-{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0331"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2025 },
+{ "hdr": "D016", "rax": "1EC04E80", "pri": "1D", "tst": "02", "fcm1": true, "cmd": {"22": "0331"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2025 },
   "signals": [
     {"id": "POLESTAR2_AC_COMP_MODULE", "path": "Engine", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "amps" }, "name": "Air conditioning compressor module A current"}
   ]},
