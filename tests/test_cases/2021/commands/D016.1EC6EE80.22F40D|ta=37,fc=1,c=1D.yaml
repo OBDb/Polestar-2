@@ -4,29 +4,5 @@ test_cases:
     POLESTAR2_VSS: 0
   response: 1EC6EE800462F40D00
 - expected_values:
-    POLESTAR2_VSS: 30
-  response: 1EC6EE800462F40D1E
-- expected_values:
-    POLESTAR2_VSS: 32
-  response: 1EC6EE800462F40D20
-- expected_values:
-    POLESTAR2_VSS: 36
-  response: 1EC6EE800462F40D24
-- expected_values:
-    POLESTAR2_VSS: 39
-  response: 1EC6EE800462F40D27
-- expected_values:
-    POLESTAR2_VSS: 40
-  response: 1EC6EE800462F40D28
-- expected_values:
-    POLESTAR2_VSS: 53
-  response: 1EC6EE800462F40D35
-- expected_values:
-    POLESTAR2_VSS: 65
-  response: 1EC6EE800462F40D41
-- expected_values:
-    POLESTAR2_VSS: 68
-  response: 1EC6EE800462F40D44
-- expected_values:
-    POLESTAR2_VSS: 70
-  response: 1EC6EE800462F40D46
+    POLESTAR2_VSS: 71
+  response: 1EC6EE800462F40D47

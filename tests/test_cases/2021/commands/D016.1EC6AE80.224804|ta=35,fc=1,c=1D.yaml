@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     POLESTAR2_HVBAT_CLT_INLET_T: 9.8
   response: 1EC6AE80056248040062
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 11
+  response: 1EC6AE8005624804006E
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 11.1
+  response: 1EC6AE8005624804006F
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 11.2
+  response: 1EC6AE80056248040070
+- expected_values:
+    POLESTAR2_HVBAT_CLT_INLET_T: 11.3
+  response: 1EC6AE80056248040071
