@@ -1,8 +1,8 @@
 command_id: D016.1ED24E80.22985C|ta=92,fc=1,c=1D
 test_cases:
 - expected_values:
-    POLESTAR2_HIGH_V_SYSTEM_V_D016: 418
-  response: 1ED24E800562985C0688
+    POLESTAR2_HIGH_V_SYSTEM_V_D016: 411.25
+  response: 1ED24E800562985C066D
 - expected_values:
     POLESTAR2_HIGH_V_SYSTEM_V_D016: 430
   response: 1ED24E800562985C06B8

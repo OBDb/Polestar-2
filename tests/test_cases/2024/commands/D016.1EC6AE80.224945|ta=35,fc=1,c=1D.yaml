@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     POLESTAR2_HVBAT_MAX_T: -49.36
   response: 1EC6AE8006624945030040
+- expected_values:
+    POLESTAR2_HVBAT_MAX_T: -49.45
+  response: 1EC6AE8006624945310037
+- expected_values:
+    POLESTAR2_HVBAT_MAX_T: -49.44
+  response: 1EC6AE8006624945330038
+- expected_values:
+    POLESTAR2_HVBAT_MAX_T: -49.45
+  response: 1EC6AE8006624945340037
+- expected_values:
+    POLESTAR2_HVBAT_MAX_T: -49.44
+  response: 1EC6AE8006624945340038

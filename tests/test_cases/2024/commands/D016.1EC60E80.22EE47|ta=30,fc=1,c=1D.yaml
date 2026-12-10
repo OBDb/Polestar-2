@@ -1,8 +1,8 @@
 command_id: D016.1EC60E80.22EE47|ta=30,fc=1,c=1D
 test_cases:
 - expected_values:
-    POLESTAR2_OUTSIDE_HEAT_T: 26.16
-  response: 1EC60E800562EE470BB1
+    POLESTAR2_OUTSIDE_HEAT_T: 20.06
+  response: 1EC60E800562EE470B74
 - expected_values:
     POLESTAR2_OUTSIDE_HEAT_T: 31.86
   response: 1EC60E800562EE470BEA
