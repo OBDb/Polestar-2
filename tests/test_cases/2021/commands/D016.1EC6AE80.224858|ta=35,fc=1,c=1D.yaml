@@ -1,11 +1,32 @@
 command_id: D016.1EC6AE80.224858|ta=35,fc=1,c=1D
 test_cases:
 - expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 383.5
+  response: 1EC6AE80056248580EFB
+- expected_values:
     POLESTAR2_HVBAT_V_IHFA_FUSE: 383.7
   response: 1EC6AE80056248580EFD
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 387
+  response: 1EC6AE80056248580F1E
 - expected_values:
     POLESTAR2_HVBAT_V_IHFA_FUSE: 390.4
   response: 1EC6AE80056248580F40
 - expected_values:
     POLESTAR2_HVBAT_V_IHFA_FUSE: 391.1
   response: 1EC6AE80056248580F47
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 391.3
+  response: 1EC6AE80056248580F49
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 391.5
+  response: 1EC6AE80056248580F4B
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 391.6
+  response: 1EC6AE80056248580F4C
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 393
+  response: 1EC6AE80056248580F5A
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 393.6
+  response: 1EC6AE80056248580F60

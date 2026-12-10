@@ -1,8 +1,26 @@
 command_id: D016.1EC6AE80.224A88|ta=35,fc=1,c=1D
 test_cases:
 - expected_values:
+    POLESTAR2_ACT_POWER: 2
+  response: 1EC6AE8005624A880002
+- expected_values:
+    POLESTAR2_ACT_POWER: 3
+  response: 1EC6AE8005624A880003
+- expected_values:
+    POLESTAR2_ACT_POWER: 9
+  response: 1EC6AE8005624A880009
+- expected_values:
     POLESTAR2_ACT_POWER: 12
   response: 1EC6AE8005624A88000C
 - expected_values:
+    POLESTAR2_ACT_POWER: 18
+  response: 1EC6AE8005624A880012
+- expected_values:
+    POLESTAR2_ACT_POWER: 23
+  response: 1EC6AE8005624A880017
+- expected_values:
     POLESTAR2_ACT_POWER: 30
   response: 1EC6AE8005624A88001E
+- expected_values:
+    POLESTAR2_ACT_POWER: 42
+  response: 1EC6AE8005624A88002A

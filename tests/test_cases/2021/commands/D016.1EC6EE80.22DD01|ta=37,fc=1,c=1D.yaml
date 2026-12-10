@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     POLESTAR2_TOT_DIST: 89975
   response: 1EC6EE800662DD01015F77
+- expected_values:
+    POLESTAR2_TOT_DIST: 89987
+  response: 1EC6EE800662DD01015F83
+- expected_values:
+    POLESTAR2_TOT_DIST: 89988
+  response: 1EC6EE800662DD01015F84
+- expected_values:
+    POLESTAR2_TOT_DIST: 89989
+  response: 1EC6EE800662DD01015F85
+- expected_values:
+    POLESTAR2_TOT_DIST: 89990
+  response: 1EC6EE800662DD01015F86

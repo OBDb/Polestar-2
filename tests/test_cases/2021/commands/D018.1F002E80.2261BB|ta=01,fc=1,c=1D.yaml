@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     POLESTAR2_ODO: 89975
   response: 1F002E80066261BB015F77
+- expected_values:
+    POLESTAR2_ODO: 89987
+  response: 1F002E80066261BB015F83
+- expected_values:
+    POLESTAR2_ODO: 89988
+  response: 1F002E80066261BB015F84
+- expected_values:
+    POLESTAR2_ODO: 89989
+  response: 1F002E80066261BB015F85
+- expected_values:
+    POLESTAR2_ODO: 89990
+  response: 1F002E80066261BB015F86
