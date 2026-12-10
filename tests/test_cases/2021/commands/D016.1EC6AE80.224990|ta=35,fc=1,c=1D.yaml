@@ -15,3 +15,12 @@ test_cases:
 - expected_values:
     POLESTAR2_HVBAT_CLT_OUTLET_T: 9.5
   response: 1EC6AE8005624990005F
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 10.7
+  response: 1EC6AE8005624990006B
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 10.8
+  response: 1EC6AE8005624990006C
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 10.9
+  response: 1EC6AE8005624990006D

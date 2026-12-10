@@ -4,20 +4,8 @@ test_cases:
     POLESTAR2_HIGH_V_SYSTEM: 40
   response: 1EC6EE80056298610000
 - expected_values:
-    POLESTAR2_HIGH_V_SYSTEM: 64.3
-  response: 1EC6EE800562986100F3
-- expected_values:
-    POLESTAR2_HIGH_V_SYSTEM: 67.5
-  response: 1EC6EE80056298610113
-- expected_values:
-    POLESTAR2_HIGH_V_SYSTEM: 77.8
-  response: 1EC6EE8005629861017A
-- expected_values:
-    POLESTAR2_HIGH_V_SYSTEM: 82.7
-  response: 1EC6EE800562986101AB
-- expected_values:
-    POLESTAR2_HIGH_V_SYSTEM: 90.4
-  response: 1EC6EE800562986101F8
-- expected_values:
     POLESTAR2_HIGH_V_SYSTEM: 36
   response: 1EC6EE8005629861FFD8
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM: 39.8
+  response: 1EC6EE8005629861FFFE

@@ -1,0 +1,20 @@
+command_id: D016.1ED24E80.22985C|ta=92,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM_V_D016: 384.5
+  response: 1ED24E800562985C0602
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM_V_D016: 384.75
+  response: 1ED24E800562985C0603
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM_V_D016: 387.25
+  response: 1ED24E800562985C060D
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM_V_D016: 389.75
+  response: 1ED24E800562985C0617
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM_V_D016: 390.75
+  response: 1ED24E800562985C061B
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM_V_D016: 391.25
+  response: 1ED24E800562985C061D

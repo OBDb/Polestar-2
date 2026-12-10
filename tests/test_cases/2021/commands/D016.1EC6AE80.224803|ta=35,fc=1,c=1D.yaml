@@ -4,23 +4,5 @@ test_cases:
     POLESTAR2_HVBAT_V: 382
   response: 1EC6AE8005624803017E
 - expected_values:
-    POLESTAR2_HVBAT_V: 383
-  response: 1EC6AE8005624803017F
-- expected_values:
-    POLESTAR2_HVBAT_V: 386
-  response: 1EC6AE80056248030182
-- expected_values:
-    POLESTAR2_HVBAT_V: 387
-  response: 1EC6AE80056248030183
-- expected_values:
-    POLESTAR2_HVBAT_V: 389
-  response: 1EC6AE80056248030185
-- expected_values:
-    POLESTAR2_HVBAT_V: 390
-  response: 1EC6AE80056248030186
-- expected_values:
-    POLESTAR2_HVBAT_V: 391
-  response: 1EC6AE80056248030187
-- expected_values:
-    POLESTAR2_HVBAT_V: 393
-  response: 1EC6AE80056248030189
+    POLESTAR2_HVBAT_V: 398
+  response: 1EC6AE8005624803018E
