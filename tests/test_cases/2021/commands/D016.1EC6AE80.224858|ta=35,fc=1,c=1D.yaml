@@ -1,0 +1,11 @@
+command_id: D016.1EC6AE80.224858|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 383.7
+  response: 1EC6AE80056248580EFD
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 390.4
+  response: 1EC6AE80056248580F40
+- expected_values:
+    POLESTAR2_HVBAT_V_IHFA_FUSE: 391.1
+  response: 1EC6AE80056248580F47

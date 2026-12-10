@@ -1,0 +1,11 @@
+command_id: D016.1EC6AE80.22489E|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_DCHG_POWER_LIM: 215.26912
+  response: 1EC6AE800762489E0CD4BF70
+- expected_values:
+    POLESTAR2_DCHG_POWER_LIM: 217.11693
+  response: 1EC6AE800762489E0CF0F120
+- expected_values:
+    POLESTAR2_DCHG_POWER_LIM: 220.17101
+  response: 1EC6AE800762489E0D1F8B80

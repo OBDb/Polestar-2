@@ -1,0 +1,14 @@
+command_id: D01A.1F422E80.22984F|ta=11,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_EVAPORATOR_T: 1.6
+  response: 1F422E800662984F001000
+- expected_values:
+    POLESTAR2_EVAPORATOR_T: 1.9
+  response: 1F422E800662984F001300
+- expected_values:
+    POLESTAR2_EVAPORATOR_T: 6.6
+  response: 1F422E800662984F004200
+- expected_values:
+    POLESTAR2_EVAPORATOR_T: 8.1
+  response: 1F422E800662984F005100

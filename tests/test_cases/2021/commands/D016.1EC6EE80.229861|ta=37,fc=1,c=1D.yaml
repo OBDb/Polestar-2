@@ -1,0 +1,11 @@
+command_id: D016.1EC6EE80.229861|ta=37,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM: 40
+  response: 1EC6EE80056298610000
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM: 67.5
+  response: 1EC6EE80056298610113
+- expected_values:
+    POLESTAR2_HIGH_V_SYSTEM: 36
+  response: 1EC6EE8005629861FFD8

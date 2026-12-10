@@ -1,0 +1,14 @@
+command_id: D01A.1F422E80.229850|ta=11,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HEAT_EXCHANGER_T: 57.9
+  response: 1F422E8006629850024300
+- expected_values:
+    POLESTAR2_HEAT_EXCHANGER_T: 58.8
+  response: 1F422E8006629850024C00
+- expected_values:
+    POLESTAR2_HEAT_EXCHANGER_T: 59.9
+  response: 1F422E8006629850025700
+- expected_values:
+    POLESTAR2_HEAT_EXCHANGER_T: 62.4
+  response: 1F422E8006629850027000

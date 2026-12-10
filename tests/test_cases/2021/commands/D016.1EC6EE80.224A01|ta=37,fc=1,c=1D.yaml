@@ -1,0 +1,11 @@
+command_id: D016.1EC6EE80.224A01|ta=37,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_ERAD_MOTOR_WINDING_T_2: 9.1
+  response: 1EC6EE8007624A010000005B
+- expected_values:
+    POLESTAR2_ERAD_MOTOR_WINDING_T_2: 11
+  response: 1EC6EE8007624A010000006E
+- expected_values:
+    POLESTAR2_ERAD_MOTOR_WINDING_T_2: 12.2
+  response: 1EC6EE8007624A010000007A
