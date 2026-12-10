@@ -1,8 +1,8 @@
 command_id: D016.1EC6AE80.224804|ta=35,fc=1,c=1D
 test_cases:
 - expected_values:
-    POLESTAR2_HVBAT_CLT_INLET_T: 24.2
-  response: 1EC6AE800562480400F2
+    POLESTAR2_HVBAT_CLT_INLET_T: 14.9
+  response: 1EC6AE80056248040095
 - expected_values:
     POLESTAR2_HVBAT_CLT_INLET_T: 25.3
   response: 1EC6AE800562480400FD

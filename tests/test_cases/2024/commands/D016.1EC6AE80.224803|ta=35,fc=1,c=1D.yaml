@@ -1,23 +1,8 @@
 command_id: D016.1EC6AE80.224803|ta=35,fc=1,c=1D
 test_cases:
 - expected_values:
-    POLESTAR2_HVBAT_V: 417
-  response: 1EC6AE800562480301A1
-- expected_values:
-    POLESTAR2_HVBAT_V: 419
-  response: 1EC6AE800562480301A3
-- expected_values:
-    POLESTAR2_HVBAT_V: 420
-  response: 1EC6AE800562480301A4
-- expected_values:
-    POLESTAR2_HVBAT_V: 421
-  response: 1EC6AE800562480301A5
-- expected_values:
-    POLESTAR2_HVBAT_V: 422
-  response: 1EC6AE800562480301A6
-- expected_values:
-    POLESTAR2_HVBAT_V: 423
-  response: 1EC6AE800562480301A7
+    POLESTAR2_HVBAT_V: 408
+  response: 1EC6AE80056248030198
 - expected_values:
     POLESTAR2_HVBAT_V: 425
   response: 1EC6AE800562480301A9

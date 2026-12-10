@@ -1,8 +1,8 @@
 command_id: D016.1EC60E80.22EE46|ta=30,fc=1,c=1D
 test_cases:
 - expected_values:
-    POLESTAR2_EXTERNAL_T_SENS: 21.16
-  response: 1EC60E800562EE460B7F
+    POLESTAR2_EXTERNAL_T_SENS: 17.46
+  response: 1EC60E800562EE460B5A
 - expected_values:
     POLESTAR2_EXTERNAL_T_SENS: 22.96
   response: 1EC60E800562EE460B91
