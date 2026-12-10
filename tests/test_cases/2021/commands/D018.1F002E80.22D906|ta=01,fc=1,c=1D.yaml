@@ -1,0 +1,7 @@
+command_id: D018.1F002E80.22D906|ta=01,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_ODO_LAST_SERVICE: 81833
+  response: |-
+    1F002E80100C62D906013FA9
+    1F002E802109B53644071100

@@ -1,0 +1,11 @@
+command_id: D016.1EC6AE80.224803|ta=35,fc=1,c=1D
+test_cases:
+- expected_values:
+    POLESTAR2_HVBAT_V: 382
+  response: 1EC6AE8005624803017E
+- expected_values:
+    POLESTAR2_HVBAT_V: 387
+  response: 1EC6AE80056248030183
+- expected_values:
+    POLESTAR2_HVBAT_V: 389
+  response: 1EC6AE80056248030185
