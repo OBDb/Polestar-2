@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     POLESTAR2_BAT_V: 14.05
   response: 1F402E80056240CD016A
+- expected_values:
+    POLESTAR2_BAT_V: 15.225
+  response: 1F402E80056240CD0199
+- expected_values:
+    POLESTAR2_BAT_V: 15.25
+  response: 1F402E80056240CD019A
