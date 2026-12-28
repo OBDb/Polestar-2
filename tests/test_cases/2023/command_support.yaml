@@ -239,4 +239,6 @@ unsupported_commands_by_ecu:
   - D01A.224028|ta=01,fc=1,c=1D:POLESTAR2_SOC
   "DA10":
   - DA10.000010.010D
+  - DA10.000010.011C
+  - DA10.000010.0142
   - DA10.000010.015B
