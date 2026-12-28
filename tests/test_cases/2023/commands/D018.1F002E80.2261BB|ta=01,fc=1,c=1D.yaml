@@ -1,6 +1,9 @@
 command_id: D018.1F002E80.2261BB|ta=01,fc=1,c=1D
 test_cases:
 - expected_values:
+    POLESTAR2_ODO: 51982
+  response: 1F002E80066261BB00CB0E
+- expected_values:
     POLESTAR2_ODO: 173780
   response: 1F002E80066261BB02A6D4
 - expected_values:
@@ -9,6 +12,3 @@ test_cases:
 - expected_values:
     POLESTAR2_ODO: 176128
   response: 1F002E80066261BB02B000
-- expected_values:
-    POLESTAR2_ODO: 177961
-  response: 1F002E80066261BB02B729
