@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     POLESTAR2_HVBAT_CLT_OUTLET_T: 27.6
   response: 1EC6AE80056249900114
+- expected_values:
+    POLESTAR2_HVBAT_CLT_OUTLET_T: 35.5
+  response: 1EC6AE80056249900163
